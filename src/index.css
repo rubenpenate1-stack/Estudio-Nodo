@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Arimo", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-nodo-noche: #000a29;
+  --color-nodo-petroleo: #007491;
+  --color-nodo-naranja: #d87043;
+  --color-nodo-naranja-hover: #c25a2d;
+  --color-nodo-gris: #b2b1b6;
+  --color-nodo-crema: #eae5e0;
+  --color-nodo-texto: #3b404c;
+  --color-nodo-texto-sec: #7a7f8a;
+}
+
+@layer base {
+  html, body {
+    font-family: "Arimo", ui-sans-serif, system-ui, sans-serif;
+    color: #3b404c;
+    background-color: #FFFFFF;
+  }
+
+  input, select, textarea, button {
+    font-family: "Arimo", ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

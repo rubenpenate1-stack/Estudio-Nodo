@@ -1,0 +1,6 @@
+{
+  "name": "Estudio Rubén",
+  "description": "Espacio de trabajo para gestión de cotizaciones, briefings, copy y comprobantes de entrega para freelancer de Social Media en El Salvador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
